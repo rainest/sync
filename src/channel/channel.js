@@ -148,19 +148,11 @@ Channel.prototype.moderators = function () {
 Channel.prototype.initModules = function () {
     const modules = {
         "./permissions"   : "permissions",
-        "./emotes"        : "emotes",
-        "./chat"          : "chat",
-        "./drink"         : "drink",
-        "./filters"       : "filters",
         "./customization" : "customization",
         "./opts"          : "options",
         "./library"       : "library",
         "./playlist"      : "playlist",
         "./mediarefresher": "mediarefresher",
-        "./voteskip"      : "voteskip",
-        "./poll"          : "poll",
-        "./kickban"       : "kickban",
-        "./ranks"         : "rank",
         "./accesscontrol" : "password",
         "./anonymouscheck": "anoncheck"
     };
